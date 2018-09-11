@@ -18,7 +18,7 @@
 * Deployment
 
  Either stop dCache and deploy RPM on the node that runs srmmanager or replace 
-=/usr/share/dcache/classes/srm-common*jar= and =/usr/share/dcache/classes/srm-server*jar= w/ 
+```/usr/share/dcache/classes/srm-common*jar``` and =/usr/share/dcache/classes/srm-server*jar= w/ 
 the above two jar files and then restart only srmmanager. 
 
 
