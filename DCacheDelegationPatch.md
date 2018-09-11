@@ -4,7 +4,7 @@
 ## Issue
 
 * dCache gridsite delegation that stores delegated credential is broken essentially at the level of constructing SQL statement that interprets absence of a role as requirement of null role. 
-* this is the patch that fixes the problem patch https://rb.dcache.org/r/11096/
+* this is the patch that fixes the problem https://rb.dcache.org/r/11096/
 
 * RPMS and Jars
 
