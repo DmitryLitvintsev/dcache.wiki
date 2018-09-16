@@ -8,7 +8,7 @@
 
 * RPMS 
 
-[dCache RPM and 2 SRM jars](https://drive.google.com/drive/folders/1CJcKE4z3LhpqDe1F86W2U1xaMJPxEmOA?usp=sharing)
+[dCache RPM](https://drive.google.com/drive/folders/1CJcKE4z3LhpqDe1F86W2U1xaMJPxEmOA?usp=sharing)
 
 
 * Deployment
